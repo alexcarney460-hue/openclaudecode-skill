@@ -1,0 +1,10 @@
+{
+  "name": "openclaudecode-telegram-mcp",
+  "version": "1.0.0",
+  "description": "Telegram MCP server for OpenClaudeCode — control Claude Code from your phone",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.0"
+  }
+}
